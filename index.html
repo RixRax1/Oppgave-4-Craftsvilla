@@ -3,65 +3,102 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Explore your creativity at Craftsvilla in Bergen. Enjoy workshops in mosaic art, watercolor painting and canvas painting with family, friends or colleagues."
+    />
     <link rel="stylesheet" href="style.css" />
     <title>Craftsvilla</title>
   </head>
+
   <body>
+    <!-- Header -->
     <header class="site-header">
-      <nav class="nav-links">
-        <ul>
-          <li><a href="#about">About</a></li>
-          <li><a href="feedback.html">Feedback</a></li>
-          <li><a href="gallery.html">Gallery</a></li>
-        </ul>
-      </nav>
+      <div class="container header-row">
+        <nav class="nav-links">
+          <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="feedback.html">Feedback</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+          </ul>
+        </nav>
 
-      <a class="logo" href="index.html">Craftsvilla</a>
+        <a class="logo" href="index.html">Craftsvilla</a>
 
-      <a class="booking-button" href="booking.html">Book now</a>
+        <a class="booking-button" href="booking.html">Book now</a>
+      </div>
     </header>
 
     <main>
+      <!-- Hero -->
       <section id="hero">
-        <div class="hero-row">
-          <h1>Memories for life</h1>
-          <img
-            src="images/painting.jpg"
-            alt="Paint brushes with different painting on them."
-          />
-        </div>
+        <div class="container">
+          <div class="hero-row">
+            <h1>Memories</h1>
+            <img
+              src="images/painting.jpg"
+              alt="Paintbrushes covered in different paint colors"
+            />
+          </div>
 
-        <div class="hero-row">
-          <img
-            src="images/paintcolorshand.jpg"
-            alt="Different color of painting on a table with a hand."
-          />
-          <h2>Create together</h2>
+          <div class="hero-row">
+            <img
+              src="images/paintcolorshand.jpg"
+              alt="A hand painting on a colorful table"
+            />
+            <h2>For life</h2>
+          </div>
         </div>
       </section>
 
+      <!-- About -->
       <section class="about" id="about">
-        <img
-          src="images/SuitcaseAbout.jpeg"
-          alt="Painting on the floor, and a man sitting on a chair."
-        />
-        <div class="about-text">
-          <h2>About Craftsvilla</h2>
-          <p>
-            Craftsvilla is a place to explore your creativity and spend quality
-            time together. We offer workshops in mosaic art, watercolor painting
-            and canvas painting for all ages.
-          </p>
-          <p>
-            Bring your family, friends or colleagues, and enjoy a relaxing
-            moment creating something of your own.
-          </p>
+        <div class="container about-row">
+          <img
+            src="images/SuitcaseAbout.jpeg"
+            alt="A man sitting on a chair beside paintings on the floor"
+          />
+
+          <div class="about-text">
+            <h2>More than a workshop</h2>
+            <p>
+              Craftsvilla is a place to explore your creativity and spend
+              quality time together. We offer workshops in mosaic art,
+              watercolor painting and canvas painting for all ages.
+            </p>
+            <p>
+              Bring your family, friends or colleagues, and enjoy a relaxing
+              moment creating something of your own.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Find us -->
+      <section class="find-us">
+        <div class="container find-us-row">
+          <div class="find-us-text">
+            <h2>Where to find us</h2>
+            <p>
+              You'll find our modern studio in the heart of Bergen. Come in, get
+              creative and enjoy some quality time together.
+            </p>
+            <p>Find us at Veiten 3, 5012 Bergen.</p>
+          </div>
+
+          <img
+            src="images/Studio.jpg"
+            alt="A woman holding a paintbrush, with the brush in focus"
+          />
         </div>
       </section>
     </main>
 
+    <!-- Footer -->
     <footer>
-      <p>&copy; 2026 Craftsvilla. All rights reserved.</p>
+      <div class="container footer-row">
+        <p>&copy; 2026 Craftsvilla. All rights reserved.</p>
+      </div>
     </footer>
   </body>
 </html>
