@@ -281,7 +281,52 @@ footer {
 }
 
 /* ========================= */
-/* BOOKING                   */
+/* WORKSHOPS                 */
+/* ========================= */
+
+.workshops {
+  padding-block: var(--section-padding);
+  background-color: var(--main-bg);
+}
+
+.workshops h1 {
+  font-size: var(--text-heading);
+  margin-bottom: var(--space-medium);
+}
+
+.workshops p {
+  font-size: var(--text-body);
+  line-height: 1.6;
+}
+
+.workshop-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-large);
+  margin-top: var(--section-gap);
+}
+
+.workshop-card {
+  padding: var(--space-large);
+  background-color: var(--second-bg);
+  border-radius: var(--radius-image);
+}
+
+.workshop-card h2 {
+  font-size: var(--text-heading);
+  margin-bottom: var(--space-small);
+}
+
+.workshop-card p + p {
+  margin-top: var(--space-small);
+}
+
+.workshop-price {
+  font-weight: 700;
+}
+
+/* ========================= */
+/* BOOKING CALENDAR          */
 /* ========================= */
 
 .booking {
@@ -296,6 +341,7 @@ footer {
 
 .booking p {
   font-size: var(--text-body);
+  line-height: 1.6;
   margin-bottom: var(--space-large);
 }
 
@@ -303,6 +349,100 @@ footer {
   display: block;
   width: 100%;
   height: 50rem;
+  margin-bottom: var(--space-medium);
   border: none;
+  border-radius: var(--radius-image);
+}
+
+.booking a {
+  color: var(--text-color);
+}
+
+.booking a:hover {
+  text-decoration: none;
+}
+
+/* ========================= */
+/* FEEDBACK                  */
+/* ========================= */
+.feedback {
+  padding-block: var(--section-padding);
+  background-color: var(--second-bg);
+}
+
+.feedback h2 {
+  font-size: var(--text-heading);
+  margin-bottom: var(--space-medium);
+}
+
+.feedback-intro {
+  font-size: var(--text-body);
+  line-height: 1.6;
+  margin-bottom: var(--space-small);
+}
+
+.feedback-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-large);
+  margin-top: var(--section-gap);
+}
+
+.feedback-card {
+  padding: var(--space-large);
+  background-color: var(--main-bg);
+  border-radius: var(--radius-image);
+}
+
+.feedback-card h3 {
+  font-size: 1.75rem;
+  margin-bottom: var(--space-small);
+}
+
+.feedback-card p {
+  font-size: var(--text-body);
+  line-height: 1.6;
+}
+
+.feedback-card .feedback-workshop {
+  margin-top: var(--space-medium);
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+/* ========================= */
+/* GALLERY                   */
+/* ========================= */
+
+.gallery {
+  padding-block: var(--section-padding);
+  background-color: var(--main-bg);
+}
+
+.gallery h2 {
+  font-size: var(--text-heading);
+  margin-bottom: var(--space-medium);
+  text-align: center;
+}
+
+.gallery p {
+  font-size: var(--text-body);
+  line-height: 1.6;
+}
+
+.gallery-images {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-large);
+  margin-top: var(--section-gap);
+}
+
+.gallery-images img {
+  display: block;
+  width: 25rem;
+  max-width: 100%;
+  height: 20rem;
+  object-fit: cover;
   border-radius: var(--radius-image);
 }
