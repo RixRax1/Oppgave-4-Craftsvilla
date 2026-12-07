@@ -251,36 +251,6 @@ h3 {
 }
 
 /* ========================= */
-/* FOOTER                    */
-/* ========================= */
-
-footer {
-  padding-block: var(--space-medium);
-  background-color: var(--second-bg);
-}
-
-.footer-links {
-  display: flex;
-  gap: var(--space-medium);
-}
-
-.footer-links a {
-  text-decoration: none;
-  color: inherit;
-}
-
-.footer-row {
-  display: grid;
-  grid-template-columns: 1fr auto;
-  align-items: center;
-  gap: var(--space-medium);
-}
-
-.footer-links a:hover {
-  text-decoration: underline;
-}
-
-/* ========================= */
 /* WORKSHOPS                 */
 /* ========================= */
 
@@ -445,4 +415,34 @@ footer {
   height: 20rem;
   object-fit: cover;
   border-radius: var(--radius-image);
+}
+
+/* ========================= */
+/* FOOTER                    */
+/* ========================= */
+
+footer {
+  padding-block: var(--space-medium);
+  background-color: var(--second-bg);
+}
+
+.footer-links {
+  display: flex;
+  gap: var(--space-medium);
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.footer-row {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: var(--space-medium);
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
 }
