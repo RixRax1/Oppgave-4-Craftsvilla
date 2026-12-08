@@ -112,9 +112,10 @@ h3 {
   text-decoration: underline;
 }
 
-.logo {
+.site-header .logo {
   font-size: var(--text-logo);
   font-weight: 700;
+  color: var(--second-bg);
 }
 
 .booking-button {
