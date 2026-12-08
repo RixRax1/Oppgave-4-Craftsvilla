@@ -380,6 +380,68 @@ h3 {
   font-weight: 700;
 }
 
+.feedback-form {
+  display: flex;
+  flex-direction: column;
+  max-width: 45rem;
+  margin-top: var(--section-gap);
+  margin-inline: auto;
+  padding: var(--space-large);
+  background-color: var(--main-bg);
+  border-radius: var(--radius-image);
+}
+
+.feedback-form h3 {
+  font-size: var(--text-heading);
+  margin-bottom: var(--space-small);
+}
+
+.feedback-form p {
+  font-size: var(--text-body);
+  line-height: 1.6;
+  margin-bottom: var(--space-medium);
+}
+
+.feedback-form label {
+  margin-top: var(--space-medium);
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+}
+
+.feedback-form input,
+.feedback-form select,
+.feedback-form textarea {
+  width: 100%;
+  padding: 1rem;
+  border: 1px solid var(--dark-color);
+  border-radius: var(--radius-image);
+  background-color: var(--main-bg);
+  color: var(--text-color);
+  font: inherit;
+}
+
+.feedback-form textarea {
+  padding: 1rem;
+  resize: vertical;
+}
+
+.feedback-form button {
+  align-self: flex-start;
+  margin-top: var(--space-medium);
+  padding: 0.75rem 1.25rem;
+  border: 1px solid var(--dark-color);
+  border-radius: var(--radius-button);
+  background-color: var(--dark-color);
+  color: var(--main-bg);
+  font: inherit;
+  cursor: pointer;
+}
+
+.feedback-form button:hover {
+  background-color: var(--main-bg);
+  color: var(--dark-color);
+}
+
 /* ========================= */
 /* GALLERY                   */
 /* ========================= */
